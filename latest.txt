@@ -1,2 +1,2 @@
-otynprFr/3VF6a7nFSXPHge9f0NM+DPTIQlFXWCQK0booBZ+QxFdcfwghq7AewhOgoj3wMJQHt9ryiYIVbr4Dw==
-{"file":"PhoneDeck-Setup-5.4.exe","sha256":"52e8ba2494cf6ca88b061b15be457ea1cff608cf8b6e893c75b4a555b1850356","size":5467012,"ver":"5.4"}
+K7q6asTs4oTMyrlHiIeeHpJWFyUh758kzinIFil/2lCKZT4eSBRyq0MnXZjQff9avIWjDzoRNoFhRRiIJqKKBg==
+{"file":"PhoneDeck-Setup-5.5.exe","sha256":"df3984b79383ab608cea6ce920bd93fd2114f57fe136bfdaa92b1d7f6f4155ba","size":5468968,"ver":"5.5"}
